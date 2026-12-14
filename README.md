@@ -11,7 +11,7 @@ This repository presents a research-oriented Batteryless Internet of Things (IoT
 
 The proposed system investigates the integration of solar and piezoelectric energy harvesting with an ESP32-based IoT architecture. Machine learning models are developed to predict the next-step supercapacitor voltage using environmental, energy-generation, and system-operating parameters.
 
-The initial machine learning experiments use a synthetic dataset containing 200,000 records. These experiments establish a baseline for future evaluation using real-world hardware measurements.
+The initial machine learning experiments dataset containing 200,000 records. These experiments establish a baseline for future evaluation using real-world hardware measurements.
 
 ## 2. Research Objectives
 
